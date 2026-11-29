@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-Nueva feature añadida!
-=======
+
 nueva funcionalidad agregada, vamos al rebase.
 
->>>>>>> feature-branch
